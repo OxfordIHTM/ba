@@ -1,0 +1,16 @@
+Package: ba
+Type: Package
+Title: Utilities for Bland-Altman Analysis and Plotting
+Version: 0.0.0.9000
+Authors@R: person("Ernest", "Guevarra", 
+    comment = c(ORCID = "0000-0002-4887-4415"), 
+    email = "ernest@guevarra.io", role = c("aut", "cre"))
+Description: Bland-Altman analysis is a statistical method, often visualized as
+    a plot, used to assess the agreement between two different measurement 
+    methods, by examining the mean difference and the limits of agreement. This
+    package provides tools for performing the Bland-Altman analysis and in
+    creating the corresponding plots.
+License: GPL (>= 3)
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.3.2
